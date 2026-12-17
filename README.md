@@ -109,7 +109,7 @@ A college management system designed to digitize college processes and improve t
 ## 📊 GitHub Contributions
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArpitBavankule1&theme=github-compact&hide_border=true" />
+  <img width="95%" alt="GitHub Contributions Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ArpitBavankule1&theme=github-compact&hide_border=true" />
 </p>
 
 ---
